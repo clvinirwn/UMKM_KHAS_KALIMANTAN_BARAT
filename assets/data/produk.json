@@ -1,0 +1,8 @@
+[
+  {"id":"p1","nama":"Kerupuk Basah","kategori":"Makanan","harga":25000,"stok":85,"status":"Aktif","gambar":"images/kerupuk-basah.jpg","deskripsi":"Kerupuk basah khas Kalimantan Barat."},
+  {"id":"p2","nama":"Keripik Pisang","kategori":"Camilan","harga":18000,"stok":120,"status":"Aktif","gambar":"images/keripik-pisang.jpg","deskripsi":"Keripik pisang renyah khas Kalimantan Barat dari UMKM lokal."},
+  {"id":"p3","nama":"Sambal Terasi","kategori":"Bumbu","harga":30000,"stok":64,"status":"Aktif","gambar":"images/sambal-terasi.jpg","deskripsi":"Sambal terasi khas daerah."},
+  {"id":"p4","nama":"Ikan Asin Premium","kategori":"Makanan","harga":40000,"stok":6,"status":"Stok menipis","gambar":"images/ikan-peda.jpg","deskripsi":"Ikan asin pilihan."},
+  {"id":"p5","nama":"Kue Bingke","kategori":"Kue","harga":22000,"stok":40,"status":"Aktif","gambar":"images/kue-bingke.jpg","deskripsi":"Kue bingke khas Kalimantan Barat."},
+  {"id":"p6","nama":"Dodol Kelapa","kategori":"Camilan","harga":20000,"stok":0,"status":"Stok habis","gambar":"images/dodol-kelapa.jpg","deskripsi":"Dodol kelapa khas lokal."}
+]

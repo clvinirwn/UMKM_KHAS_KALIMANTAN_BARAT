@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produk | Admin UMKM Khas Kalbar</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten utama</a>
+<div class="admin">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><strong>🌴 UMKM Khas Kalbar</strong><span>Panel admin UMKM</span></a>
+    <nav aria-label="Menu admin">
+      <ul class="menu">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="produk.html" aria-current="page">Produk</a></li>
+      <li><a href="tambah-produk.html">Tambah produk</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot">
+      <a href="../index.html">Lihat toko</a>
+      <a href="login.html" data-demo-logout>Keluar</a>
+    </div>
+  </aside>
+  <main class="main" id="konten">
+    <header class="topbar">
+      <div><h1>Produk</h1><p class="sub">Kelola semua produk yang tampil di katalog.</p></div>
+      <a class="btn" href="tambah-produk.html">Tambah produk</a>
+    </header>
+    <div class="alat">
+      <input type="search" aria-label="Cari produk" placeholder="Cari nama produk" style="max-width:260px">
+      <select aria-label="Filter status" style="max-width:200px">
+        <option>Semua status</option><option>Aktif</option><option>Stok menipis</option><option>Stok habis</option>
+      </select>
+    </div>
+    <p id="jumlah-hasil" class="jumlah-hasil" role="status" aria-live="polite">Menampilkan 6 dari 6 produk</p>
+    <p id="status-hapus" class="status" role="status" tabindex="-1"></p>
+    <div class="tabel-wrap">
+      <table>
+        <caption class="sr">Daftar produk</caption>
+        <thead><tr><th scope="col">Produk</th><th scope="col">Kategori</th><th scope="col" class="angka">Harga</th><th scope="col" class="angka">Stok</th><th scope="col">Status</th><th scope="col">Aksi</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/kerupuk-basah.jpg" alt=""><span class="nama">Kerupuk Basah</span></div></td>
+            <td>Makanan</td>
+            <td class="angka">Rp 25.000</td>
+            <td class="angka">85</td>
+            <td><span class="badge aktif">Aktif</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Kerupuk Basah</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Kerupuk Basah" aria-label="Hapus Kerupuk Basah">Hapus</button>
+            </div></td>
+          </tr>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/keripik-pisang.jpg" alt=""><span class="nama">Keripik Pisang</span></div></td>
+            <td>Camilan</td>
+            <td class="angka">Rp 18.000</td>
+            <td class="angka">120</td>
+            <td><span class="badge aktif">Aktif</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Keripik Pisang</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Keripik Pisang" aria-label="Hapus Keripik Pisang">Hapus</button>
+            </div></td>
+          </tr>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/sambal-terasi.jpg" alt=""><span class="nama">Sambal Terasi</span></div></td>
+            <td>Bumbu</td>
+            <td class="angka">Rp 30.000</td>
+            <td class="angka">64</td>
+            <td><span class="badge aktif">Aktif</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Sambal Terasi</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Sambal Terasi" aria-label="Hapus Sambal Terasi">Hapus</button>
+            </div></td>
+          </tr>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/ikan-peda.jpg" alt=""><span class="nama">Ikan Asin Premium</span></div></td>
+            <td>Makanan</td>
+            <td class="angka">Rp 40.000</td>
+            <td class="angka">6</td>
+            <td><span class="badge menipis">Stok menipis</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Ikan Asin Premium</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Ikan Asin Premium" aria-label="Hapus Ikan Asin Premium">Hapus</button>
+            </div></td>
+          </tr>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/kue-bingke.jpg" alt=""><span class="nama">Kue Bingke</span></div></td>
+            <td>Kue</td>
+            <td class="angka">Rp 22.000</td>
+            <td class="angka">40</td>
+            <td><span class="badge aktif">Aktif</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Kue Bingke</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Kue Bingke" aria-label="Hapus Kue Bingke">Hapus</button>
+            </div></td>
+          </tr>
+          <tr>
+            <td><div class="prod"><img class="thumb" src="../images/dodol-kelapa.jpg" alt=""><span class="nama">Dodol Kelapa</span></div></td>
+            <td>Camilan</td>
+            <td class="angka">Rp 20.000</td>
+            <td class="angka">0</td>
+            <td><span class="badge habis">Stok habis</span></td>
+            <td><div class="aksi">
+              <a class="btn sekunder kecil" href="edit-produk.html">Edit<span class="sr"> Dodol Kelapa</span></a>
+              <button class="btn bahaya kecil" type="button" data-hapus="Dodol Kelapa" aria-label="Hapus Dodol Kelapa">Hapus</button>
+            </div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <dialog id="modal-hapus" class="modal" aria-labelledby="modal-judul" aria-describedby="modal-isi">
+      <h2 id="modal-judul">Hapus produk?</h2>
+      <p id="modal-isi"><strong id="modal-nama"></strong> akan dihapus dari daftar produk. Tindakan ini tidak dapat dibatalkan.</p>
+      <div class="aksi-form">
+        <button class="btn sekunder" type="button" id="modal-batal">Batal</button>
+        <button class="btn bahaya-isi" type="button" id="modal-ya">Ya, hapus</button>
+      </div>
+    </dialog>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo Keripik Pisang">
+<circle cx="100" cy="100" r="96" fill="#fef3c7" stroke="#b45309" stroke-width="6"/>
+<g fill="#fbbf24" stroke="#b45309" stroke-width="3">
+<circle cx="72" cy="70" r="26"/><circle cx="128" cy="76" r="24"/><circle cx="100" cy="112" r="27"/>
+</g>
+<g fill="#b45309">
+<circle cx="72" cy="70" r="3"/><circle cx="64" cy="64" r="2"/><circle cx="80" cy="77" r="2"/>
+<circle cx="128" cy="76" r="3"/><circle cx="121" cy="70" r="2"/><circle cx="135" cy="82" r="2"/>
+<circle cx="100" cy="112" r="3"/><circle cx="92" cy="106" r="2"/><circle cx="108" cy="119" r="2"/>
+</g>
+<text x="100" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#7c3a06">KERIPIK</text>
+<text x="100" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#7c3a06">PISANG</text>
+</svg>

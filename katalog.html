@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Katalog produk khas Kalimantan Barat dengan pencarian, filter kategori, dan pengurutan harga.">
+<title>Katalog | UMKM Khas Kalimantan Barat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#utama">Lewati ke konten utama</a>
+<header class="situs"><div class="container">
+<a class="logo" href="index.html">🌴 UMKM Khas Kalbar</a>
+<nav aria-label="Navigasi utama"><ul>
+<li><a href="index.html">Beranda</a></li>
+<li><a href="katalog.html" aria-current="page">Katalog</a></li>
+<li><a href="detail-produk.html">Detail Produk</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="kontak.html">Kontak</a></li>
+</ul></nav></div></header>
+<main id="utama" class="container">
+<section>
+<h1>Katalog Produk</h1>
+<p>Pilih produk khas Kalimantan Barat favoritmu. Gunakan pencarian dan filter untuk menemukan produk dengan mudah.</p>
+<div class="kontrol-katalog" aria-label="Kontrol katalog">
+  <div class="kontrol-field"><label for="cari-produk">Cari produk</label><input id="cari-produk" type="search" placeholder="Contoh: kerupuk basah" autocomplete="off"></div>
+  <div class="kontrol-field"><label for="filter-kategori">Filter kategori</label><select id="filter-kategori"><option value="semua">Semua kategori</option></select></div>
+  <div class="kontrol-field"><label for="urut-harga">Urutkan harga</label><select id="urut-harga"><option value="default">Urutan awal</option><option value="termurah">Harga termurah</option><option value="termahal">Harga termahal</option></select></div>
+</div>
+<p id="jumlah-produk" class="jumlah-produk" role="status" aria-live="polite">Memuat produk...</p>
+<div id="daftar-produk" class="grid" aria-busy="true"></div>
+<p id="pesan-katalog" class="status" role="status" hidden></p>
+</section>
+<section><div class="cta"><h2>Mau pesan oleh-oleh khas Kalbar?</h2><p>Hubungi kami, pesanan dikirim ke seluruh Indonesia.</p><a class="btn" href="kontak.html">Pesan Sekarang</a></div></section>
+</main>
+<footer class="situs"><div class="container">
+<div><strong>UMKM Khas Kalimantan Barat</strong><p>Produk khas lokal langsung dari pelaku UMKM.</p></div>
+<div><strong>Menu</strong><ul><li><a href="index.html">Beranda</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="detail-produk.html">Detail Produk</a></li><li><a href="tentang.html">Tentang</a></li><li><a href="kontak.html">Kontak</a></li><li><a href="admin/login.html">Admin</a></li></ul></div>
+<div><strong>Kontak</strong><p>WhatsApp: 0895636655005<br>Email: <a href="mailto:clvinirwn@gmail.com">clvinirwn@gmail.com</a></p></div>
+</div><p class="hak">&copy; 2026 UMKM Khas Kalimantan Barat</p></footer>
+<script src="assets/js/main.js"></script>
+</body></html>

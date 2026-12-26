@@ -1,0 +1,145 @@
+/* Admin UMKM Khas Kalimantan Barat - Minggu 6 */
+:root{
+  --primer:#b45309; --primer-gelap:#7c3a06; --hutan:#2b2118; --hutan-2:#4a3727; --emas:#fbbf24; --bata:#b91c1c;
+  --latar:#fffaf0; --kartu:#ffffff; --teks:#2b2118; --redup:#6b5d50; --garis:#ead9bf;
+  --ok-bg:#dcfce7; --ok:#15803d; --warn-bg:#fef3c7; --warn:#92400e; --bad-bg:#fee2e2; --bad:#b91c1c; --draft-bg:#e5e7eb; --draft:#4b5563;
+  --sidebar:248px; --r:12px;
+  font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--latar);color:var(--teks);line-height:1.55;font-size:15px}
+a{color:var(--primer)}
+:focus-visible{outline:3px solid var(--emas);outline-offset:2px}
+
+/* Layout */
+.admin{display:grid;grid-template-columns:var(--sidebar) 1fr;min-height:100vh}
+.sidebar{background:var(--hutan);color:#f3e9d9;padding:24px 14px;display:flex;flex-direction:column;gap:24px;position:sticky;top:0;height:100vh}
+.brand{color:inherit;display:block;text-decoration:none;padding:0 10px}
+.brand strong{display:block;font-size:1.1rem;color:#fff}
+.brand span{font-size:.8rem;color:#d9c7ac}
+.menu{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.menu a{color:inherit;display:block;padding:10px 12px;border-radius:var(--r);text-decoration:none;border-left:4px solid transparent}
+.menu a:hover{background:var(--hutan-2)}
+.menu a[aria-current="page"]{background:var(--hutan-2);border-left-color:var(--emas);font-weight:700;color:#fff}
+.sidebar-foot{margin-top:auto;display:flex;flex-direction:column;gap:4px;border-top:1px solid #5c4733;padding-top:14px}
+.sidebar-foot a{color:inherit;padding:8px 12px;border-radius:var(--r);text-decoration:none;font-size:.9rem}
+.sidebar-foot a:hover{background:var(--hutan-2)}
+
+.main{padding:28px clamp(16px,4vw,40px) 48px;min-width:0}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+h1{font-size:1.6rem;margin:0 0 4px;line-height:1.2}
+.sub{margin:0;color:var(--redup)}
+
+/* Kartu & statistik */
+.card{background:var(--kartu);border:1px solid var(--garis);border-radius:var(--r);padding:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:24px}
+.stat{background:var(--kartu);border:1px solid var(--garis);border-radius:var(--r);padding:16px;border-top:4px solid var(--hutan-2)}
+.stat.warn{border-top-color:var(--emas)} .stat.bad{border-top-color:var(--bata)}
+.stat .angka{font-size:1.9rem;font-weight:800;line-height:1.1}
+.stat .label{color:var(--redup);font-size:.9rem}
+h2{font-size:1.1rem;margin:0 0 12px}
+
+/* Tombol */
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:var(--r);border:1px solid var(--primer);background:var(--primer);color:#fff;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--primer-gelap)}
+.btn.sekunder{background:#fff;color:var(--primer)}
+.btn.sekunder:hover{background:var(--latar)}
+.btn.kecil{padding:5px 11px;font-size:.85rem}
+.btn.bahaya{background:#fff;color:var(--bata);border-color:var(--bata)}
+.btn.bahaya:hover{background:var(--bad-bg)}
+.aksi{display:flex;gap:6px;flex-wrap:wrap}
+
+/* Badge status */
+.badge{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700;white-space:nowrap}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.badge.aktif{background:var(--ok-bg);color:var(--ok)}
+.badge.menipis{background:var(--warn-bg);color:var(--warn)}
+.badge.habis{background:var(--bad-bg);color:var(--bad)}
+.badge.draft{background:var(--draft-bg);color:var(--draft)}
+
+/* Tabel */
+.tabel-wrap{position:relative;overflow-x:auto;border:1px solid var(--garis);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:720px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--garis);vertical-align:middle}
+th{background:#f5e9d3;font-size:.85rem}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fff6e6}
+td.angka{text-align:right;font-variant-numeric:tabular-nums}
+th.angka{text-align:right}
+.nama{font-weight:700}
+.kecil-teks{color:var(--redup);font-size:.85rem;display:block}
+.alat{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.alat input,.alat select{padding:9px 12px}
+
+/* Form */
+.form{display:grid;gap:18px;max-width:720px}
+.baris{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field .bantu{display:block;color:var(--redup);font-size:.85rem;margin-top:4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid #b9a98f;border-radius:var(--r);font:inherit;background:#fff;color:var(--teks)}
+textarea{min-height:110px;resize:vertical}
+.aksi-form{display:flex;gap:10px;flex-wrap:wrap}
+.crumb{font-size:.9rem;color:var(--redup);margin-bottom:8px}
+.crumb a{color:var(--primer)}
+
+/* Login */
+.login{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.login-brand{background:var(--hutan);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:flex-end;
+  background-image:repeating-linear-gradient(135deg,transparent 0 22px,rgba(217,162,27,.16) 22px 24px)}
+.login-brand h1{font-size:2.2rem;max-width:14ch}
+.login-brand p{color:#cfe0d6;max-width:36ch}
+.login-form{display:grid;place-content:center;padding:32px}
+.login-form form{width:min(360px,100%);display:grid;gap:18px}
+.cek{display:flex;align-items:center;gap:8px}
+.cek input{width:auto}
+.cek label{margin:0;font-weight:400}
+
+/* Responsif */
+@media (max-width:860px){
+  .admin{grid-template-columns:1fr}
+  .sidebar{position:static;height:auto;padding:14px;gap:12px}
+  .menu{flex-direction:row;flex-wrap:wrap}
+  .sidebar-foot{flex-direction:row;margin-top:0;border-top:0;padding-top:0}
+  .login{grid-template-columns:1fr}
+  .login-brand{padding:32px 24px;min-height:200px}
+  .baris{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.thumb{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none}
+.prod{display:flex;align-items:center;gap:12px}
+.login-brand{background-image:repeating-linear-gradient(135deg,transparent 0 22px,rgba(251,191,36,.14) 22px 24px)}
+.btn.sekunder:hover{background:#fff6e6}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+
+.status{margin:0 0 12px;min-height:0;color:var(--ok);font-weight:700}
+.status.tampil{padding:10px 14px;background:var(--ok-bg);border-radius:var(--r)}
+.status:focus{outline:none}
+.modal{border:1px solid var(--garis);border-radius:var(--r);padding:24px;max-width:min(440px,calc(100% - 32px));color:var(--teks)}
+.modal::backdrop{background:rgba(43,33,24,.55)}
+.modal h2{margin:0 0 8px}
+.modal p{margin:0 0 20px}
+.btn.bahaya-isi{background:var(--bata);border-color:var(--bata);color:#fff}
+.btn.bahaya-isi:hover{background:#8f1717}
+
+
+/* Mode gelap opsional untuk demonstrasi UTS */
+:root[data-theme="gelap"]{color-scheme:dark;--latar:#171717;--kartu:#242424;--teks:#f5eee5;--redup:#c3b7aa;--garis:#49413a;--primer:#f59e0b;--primer-gelap:#78350f;--hutan:#171717;--hutan-2:#33291f;--ok-bg:#123b27;--ok:#86efac;--warn-bg:#493719;--warn:#fde68a;--bad-bg:#4c2020;--bad:#fecaca;--draft-bg:#383838;--draft:#e5e7eb}
+:root[data-theme="gelap"] .tabel-wrap{background:var(--kartu)}
+:root[data-theme="gelap"] th{background:#33291f}
+:root[data-theme="gelap"] tbody tr:hover{background:#302820}
+:root[data-theme="gelap"] input,:root[data-theme="gelap"] select,:root[data-theme="gelap"] textarea{background:#242424;color:var(--teks);border-color:#655747}
+:root[data-theme="gelap"] .btn.sekunder{background:#242424;color:#fbbf24}
+:root[data-theme="gelap"] .btn.bahaya{background:#242424;color:#fca5a5}
+:root[data-theme="gelap"] .modal{background:#242424;color:var(--teks);border-color:var(--garis)}
+.theme-toggle{position:fixed;right:16px;bottom:16px;z-index:1000;padding:10px 14px;border:1px solid #d6a23a;border-radius:999px;background:#2b2118;color:#fff;font:600 .9rem system-ui,sans-serif;box-shadow:0 4px 16px #0003;cursor:pointer}
+.theme-toggle:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+
+/* Upload dan pratinjau foto produk */
+.field-gambar input[type="file"]{padding:10px;background:#fffdf8;border-style:dashed}
+.preview-gambar{display:block;width:min(100%,260px);max-height:190px;object-fit:contain;object-position:left center;margin-top:10px;border:1px solid #e4d8c3;border-radius:12px;padding:6px;background:#fff}
+.preview-gambar[hidden]{display:none}
+
+/* Jumlah hasil pencarian dan filter produk */
+.jumlah-hasil{margin:0 0 12px;color:var(--redup);font-size:.9rem;font-weight:600}

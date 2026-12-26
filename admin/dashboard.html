@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Admin UMKM Khas Kalbar</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten utama</a>
+<div class="admin">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><strong>🌴 UMKM Khas Kalbar</strong><span>Panel admin UMKM</span></a>
+    <nav aria-label="Menu admin">
+      <ul class="menu">
+      <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="tambah-produk.html">Tambah produk</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot">
+      <a href="../index.html">Lihat toko</a>
+      <a href="login.html" data-demo-logout>Keluar</a>
+    </div>
+  </aside>
+  <main class="main" id="konten">
+    <header class="topbar">
+      <div><h1>Dashboard</h1><p class="sub">Ringkasan toko UMKM Khas Kalimantan Barat.</p></div>
+      <a class="btn" href="tambah-produk.html">Tambah produk</a>
+    </header>
+    <section class="stats" aria-label="Ringkasan">
+      <div class="stat"><div class="angka">6</div><div class="label">Total produk</div></div>
+      <div class="stat"><div class="angka">4</div><div class="label">Produk aktif</div></div>
+      <div class="stat warn"><div class="angka">1</div><div class="label">Stok menipis</div></div>
+      <div class="stat bad"><div class="angka">1</div><div class="label">Stok habis</div></div>
+    </section>
+    <section class="card" aria-labelledby="h-perhatian">
+      <h2 id="h-perhatian">Perlu perhatian</h2>
+      <div class="tabel-wrap">
+        <table>
+          <caption class="sr">Produk yang perlu diisi stoknya</caption>
+          <thead><tr><th scope="col">Produk</th><th scope="col" class="angka">Stok</th><th scope="col">Status</th><th scope="col">Aksi</th></tr></thead>
+          <tbody>
+            <tr><td><div class="prod"><img class="thumb" src="../images/ikan-peda.jpg" alt=""><span class="nama">Ikan Asin Premium</span></div></td><td class="angka">6</td><td><span class="badge menipis">Stok menipis</span></td><td><a class="btn sekunder kecil" href="edit-produk.html?id=p4">Isi stok<span class="sr"> Ikan Asin Premium</span></a></td></tr>
+            <tr><td><div class="prod"><img class="thumb" src="../images/dodol-kelapa.jpg" alt=""><span class="nama">Dodol Kelapa</span></div></td><td class="angka">0</td><td><span class="badge habis">Stok habis</span></td><td><a class="btn sekunder kecil" href="edit-produk.html?id=p6">Isi stok<span class="sr"> Dodol Kelapa</span></a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:14px 0 0"><a href="produk.html">Lihat semua produk</a></p>
+    </section>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

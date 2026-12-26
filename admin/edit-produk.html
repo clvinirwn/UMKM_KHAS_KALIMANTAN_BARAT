@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit produk | Admin UMKM Khas Kalbar</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten utama</a>
+<div class="admin">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><strong>🌴 UMKM Khas Kalbar</strong><span>Panel admin UMKM</span></a>
+    <nav aria-label="Menu admin">
+      <ul class="menu">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="produk.html" aria-current="page">Produk</a></li>
+      <li><a href="tambah-produk.html">Tambah produk</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot">
+      <a href="../index.html">Lihat toko</a>
+      <a href="login.html" data-demo-logout>Keluar</a>
+    </div>
+  </aside>
+  <main class="main" id="konten">
+    <p class="crumb"><a href="produk.html">Produk</a> / Edit produk</p>
+    <header class="topbar"><div><h1>Edit produk</h1><p class="sub">Ubah data produk, lalu simpan perubahan.</p></div></header>
+    <form class="form card" data-product-form="edit">
+      <div class="field"><label for="nama">Nama produk</label>
+        <input id="nama" name="nama" type="text" required value="Keripik Pisang"></div>
+      <div class="baris">
+        <div class="field"><label for="kategori">Kategori</label>
+          <select id="kategori" name="kategori"><option selected>Camilan</option><option>Makanan</option><option>Bumbu</option><option>Kue</option></select></div>
+        <div class="field"><label for="status">Status</label>
+          <select id="status" name="status"><option selected>Aktif</option><option>Stok menipis</option><option>Stok habis</option></select></div>
+      </div>
+      <div class="baris">
+        <div class="field"><label for="harga">Harga (Rp)</label>
+          <input id="harga" name="harga" type="number" min="0" step="500" required value="18000"></div>
+        <div class="field"><label for="stok">Stok</label>
+          <input id="stok" name="stok" type="number" min="0" required value="120"></div>
+      </div>
+      <div class="field field-gambar">
+        <label for="gambar">Foto produk (opsional)</label>
+        <input id="gambar" name="gambar" type="file" accept="image/png,image/jpeg,image/webp">
+        <span class="bantu">Pilih gambar JPG, PNG, atau WebP. Maksimal 5 MB. Gambar akan diperkecil otomatis agar hemat penyimpanan.</span>
+        <img id="preview-gambar" class="preview-gambar" alt="Pratinjau gambar produk" hidden>
+      </div>
+      <div class="field"><label for="deskripsi">Deskripsi</label>
+        <textarea id="deskripsi" name="deskripsi" aria-describedby="bantu-d">Keripik pisang renyah khas Kalimantan Barat dari UMKM lokal.</textarea>
+        <span class="bantu" id="bantu-d">Ceritakan asal daerah dan bahan utama produk.</span></div>
+      <div class="aksi-form">
+        <button class="btn" type="submit">Simpan perubahan</button>
+        <a class="btn sekunder" href="produk.html">Batal</a>
+      </div>
+    </form>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
